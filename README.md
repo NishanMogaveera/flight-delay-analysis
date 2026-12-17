@@ -78,4 +78,5 @@ Three tables, loaded into MySQL from CSV files:
 ## Author
 
 **Nishan Mogaveera**
-[www.linkedin.com/in/nishan-mogaveera-b6082b362] · [mogaveeranishan@gmail.com] · 
+
+www.linkedin.com/in/nishan-mogaveera-b6082b362 · mogaveeranishan@gmail.com · 
